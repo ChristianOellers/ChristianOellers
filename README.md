@@ -164,12 +164,12 @@ Published code, from snippets to full apps.
 
 ## Profiles
 
-| Website                                                                  | Content                                              |
-| ------------------------------------------------------------------------ | ---------------------------------------------------- |
-| [Stack Overflow](https://stackoverflow.com/users/1045692/theremotecoder) | Full-Stack development                               |
-| [Artstation](https://www.artstation.com/drawfulmind)                     | Illustrations, photo editing, creative/ game/ 3D art |
-| [Behance](https://www.behance.net/DrawfulMind)                           | Brand Identity and logo design                       |
-| [Dribbble](https://www.dribbble.com/DrawfulMind)                         | UI, UX, Web Design, Concepts                         |
+| Website                                                          | Content                                              |
+| ---------------------------------------------------------------- | ---------------------------------------------------- |
+| [Stack Overflow](https://stackoverflow.com/users/theremotecoder) | Full-Stack development                               |
+| [Artstation](https://www.artstation.com/drawfulmind)             | Illustrations, photo editing, creative/ game/ 3D art |
+| [Behance](https://www.behance.net/DrawfulMind)                   | Brand Identity and logo design                       |
+| [Dribbble](https://www.dribbble.com/DrawfulMind)                 | UI, UX, Web Design, Concepts                         |
 
 <br>
 
