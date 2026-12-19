@@ -12,7 +12,7 @@ Founder of and Full-Stack Developer at Codeconut Ltd., founded in 2019 in sunny
 
 **Experience**
 
-- 20+ years of software engineering
+- 19+ years of software engineering
 - 70+ projects across 45+ industries and counting
 - Roles: frontend, backend, full-stack, interim team lead/ PM
 - Agile, Kanban, and Scrum environment experience with Sprints
